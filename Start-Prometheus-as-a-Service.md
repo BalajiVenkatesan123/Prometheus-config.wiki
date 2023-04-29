@@ -27,8 +27,11 @@ Add the below script and save
 Now start and check the service is running.
 
 `sudo service prometheus start`
+
 `sudo service prometheus status`
+
 We can now leave the new Prometheus service running. If you ever need to stop the new Prometheus service, then type
 
 `sudo service prometheus stop`
+
 `sudo service prometheus status`
