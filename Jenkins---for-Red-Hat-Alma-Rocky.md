@@ -1,14 +1,12 @@
-# For debian/ubuntu distro
-
 ### java installation
 
 - update os the latest version
 
-`sudo apt update`
+`sudo yum update`
 
 - install compatible java version (java 11 or 17)
 
-`sudo apt install openjdk-11-jdk`
+`sudo yum install openjdk-11-jdk`
 
 - to check the installed version
 
@@ -19,21 +17,17 @@
 
 - run the following command to download jenkins package
 
-`curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo tee \`
-  
-`/usr/share/keyrings/jenkins-keyring.asc > /dev/null`
+`sudo wget -O /etc/yum.repos.d/jenkins.repo \`
+   
+ `https://pkg.jenkins.io/redhat-stable/jenkins.repo`
 
-`echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] \`
-  
-`https://pkg.jenkins.io/debian-stable binary/ | sudo tee \`
-  
-`/etc/apt/sources.list.d/jenkins.list > /dev/null`
+`sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key`
 
 - once done run the following command
 
-`sudo apt-get update`
+`sudo yum update`
 
-`sudo apt-get install jenkins`
+`sudo yum install jenkins`
 
 
 ### Start jenkins 
