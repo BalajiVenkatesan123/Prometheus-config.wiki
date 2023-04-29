@@ -1,4 +1,3 @@
-# For debian/ubuntu distro
 
 ### java installation
 
