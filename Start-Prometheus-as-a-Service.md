@@ -8,16 +8,16 @@ Create a file called prometheus.service
 
 Add the below script and save
 
-**[Unit]**
-**Description=Prometheus Service**
-**After=network.target**
+`[Unit]`
+`Description=Prometheus Service`
+`After=network.target`
 
-**[Service]**
-**Type=simple**
-**ExecStart=/usr/local/bin/prometheus/prometheus --config.file=/usr/local/bin/prometheus/prometheus.yml**
+`[Service]`
+`Type=simple`
+`ExecStart=/usr/local/bin/prometheus/prometheus --config.file=/usr/local/bin/prometheus/prometheus.yml`
 
-**[Install]**
-**WantedBy=multi-user.target**
+`[Install]`
+`WantedBy=multi-user.target`
 
 Now start and check the service is running.
 
