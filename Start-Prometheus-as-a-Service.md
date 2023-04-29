@@ -8,9 +8,9 @@ Create a file called prometheus.service
 
 Add the below script and save
 
-[Unit]
-Description=Prometheus Service
-After=network.target
+**[Unit]**
+**Description=Prometheus Service**
+**After=network.target**
 
 **[Service]**
 **Type=simple**
