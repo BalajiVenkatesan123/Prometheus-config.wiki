@@ -14,15 +14,15 @@ Or just copy/paste this pre created command below for prometheus-2.14.
 
 If all is ok, then we can untar the gz archive.
 
-tar xvfz prometheus-2.14.0.linux-amd64.tar.gz
+`tar xvfz prometheus-2.14.0.linux-amd64.tar.gz`
 
 Now CD into the folder
 
-cd prometheus-2.14.0.linux-amd64
+`cd prometheus-2.14.0.linux-amd64`
 
 And start it
 
-./prometheus --config.file=prometheus.yml
+`./prometheus`
 
 Prometheus should now be running.
 
