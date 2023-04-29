@@ -10,7 +10,7 @@ Once you have an Ubuntu 18 server ready, you can find the latest version of the 
 
 Or just copy/paste this pre created command below for prometheus-2.14.
 
-wget https://github.com/prometheus/prometheus/releases/download/v2.18.1/prometheus-2.18.1.linux-amd64.tar.gz
+**wget https://github.com/prometheus/prometheus/releases/download/v2.18.1/prometheus-2.18.1.linux-amd64.tar.gz**
 
 If all is ok, then we can untar the gz archive.
 
